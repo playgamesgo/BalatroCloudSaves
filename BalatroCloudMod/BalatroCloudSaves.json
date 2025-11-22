@@ -1,0 +1,13 @@
+{
+  "id": "BalatroCloudSaves",
+  "name": "BalatroCloudSaves",
+  "author": ["playgamesgo"],
+  "description": "",
+  "prefix": "pplays_bcs",
+  "main_file": "BalatroCloudSaves.lua",
+  "badge_colour": "350555",
+  "dependencies": [
+    "Steamodded (>=1.*)"
+  ],
+  "version": "1.0.0"
+}
